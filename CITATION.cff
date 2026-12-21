@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper listed under preferred-citation."
+title: "Code and data for: Feasibility of distributed measurement-based quantum computing in quantum data centers"
+type: software
+authors:
+  - family-names: "Elyasi"
+    given-names: "Seyed Navid"
+    email: "elyasi@chalmers.se"
+    orcid: "https://orcid.org/0009-0008-2562-9039"
+    affiliation: "Chalmers University of Technology"
+  - family-names: "Lin"
+    given-names: "Rui"
+  - family-names: "Monti"
+    given-names: "Paolo"
+repository-code: "https://github.com/nelyasi/QDC-Quantum2.0-MBQC"
+url: "https://nelyasi.github.io/"
+keywords:
+  - "measurement-based quantum computing"
+  - "quantum data centers"
+  - "distributed quantum computing"
+preferred-citation:
+  type: conference-paper
+  title: "Feasibility of Distributed Measurement-Based Quantum Computing in Quantum Data Centers"
+  authors:
+    - family-names: "Elyasi"
+      given-names: "Seyed Navid"
+      email: "elyasi@chalmers.se"
+      orcid: "https://orcid.org/0009-0008-2562-9039"
+      affiliation: "Chalmers University of Technology"
+    - family-names: "Lin"
+      given-names: "Rui"
+    - family-names: "Monti"
+      given-names: "Paolo"
+  conference:
+    name: "Optica Quantum 2.0 Conference"
+  year: 2026
+  doi: "10.1364/QUANTUM.2026.QM2C.4"
